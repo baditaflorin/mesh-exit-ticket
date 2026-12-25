@@ -3,7 +3,7 @@ set -euo pipefail
 
 repo_dir="$(cd .. && pwd)/mesh-common"
 remote="https://github.com/baditaflorin/mesh-common.git"
-ref="7fda31aa82603cb63414932b565173db281728aa"
+ref="c0dbaca835b1d13f24c7000f80824e88626bc151"
 
 if [ -e "$repo_dir" ]; then
   if [ ! -d "$repo_dir/.git" ]; then
